@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.proverail/verifier",
+  "title": "ProveRail — 3rd-Party AI Verifier & Privacy Shield",
+  "description": "Deterministic AI quote math, promise & PII verifier with SHA-256 seals and free $50 faucet.",
+  "version": "1.1.0",
+  "websiteUrl": "https://proverail.com/pair",
+  "icons": [
+    {
+      "src": "https://proverail.com/icon-192.png",
+      "mimeType": "image/png",
+      "sizes": ["192x192"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://proverail.com/mcp"
+    }
+  ]
+}
